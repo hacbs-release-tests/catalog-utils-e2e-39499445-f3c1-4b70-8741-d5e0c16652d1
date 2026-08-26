@@ -46,7 +46,7 @@ spec:
           - name: PR_GIT_REVISION
         steps:
           - name: get-container-image
-            image: quay.io/konflux-ci/release-service-utils@sha256:0b35e861c83b9c1141e3a8d7a8924cc9c4ae0b09dc87938971eee66ee9b9aaaf
+            image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:bb0e81887841915f70142c2844be2e26cc99a11b678215841dc0746a2cde07ff
             env:
               - name: SNAPSHOT
                 value: $(params.SNAPSHOT)
